@@ -1,0 +1,15 @@
+server.items.Ore_Bluestone.name=Raw Bluestone Ore
+server.items.Ore_Bluestone.description=Bluestone in it's natural form. It feels like there is some hidden potential inside it.
+server.items.Ore_Bluestone_Stone.name=Bluestone Ore - Stone
+server.items.Ore_Bluestone_Stone.description=Bluestone ore embedded in regular stone.
+server.items.Ore_Bluestone_Basalt.name=Bluestone Ore - Basalt
+server.items.Ore_Bluestone_Basalt.description=Bluestone ore embedded in basalt.
+server.items.Ore_Bluestone_Sandstone.name=Bluestone Ore - Sandstone
+server.items.Ore_Bluestone_Sandstone.description=Bluestone ore embedded in sandstone.
+server.items.Ore_Bluestone_Shale.name=Bluestone Ore - Shale
+server.items.Ore_Bluestone_Shale.description=Bluestone ore embedded in shale.
+server.items.Ore_Bluestone_Slate.name=Bluestone Ore - Slate
+server.items.Ore_Bluestone_Slate.description=Bluestone ore embedded in slate.
+server.items.Ore_Bluestone_Volcanic.name=Bluestone Ore - Volcanic
+server.items.Ore_Bluestone_Volcanic.description=Bluestone ore embedded in volcanic rock.
+server.items.Ingredient_Bar_Bluestone.name=Bluestone Ingot

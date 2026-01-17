@@ -1,0 +1,51 @@
+{
+  "Parent": "Ore_Bluestone_Stone",
+  "TranslationProperties": {
+    "Name": "server.items.Ore_Bluestone_Shale.name",
+    "Description": "server.items.Ore_Bluestone_Shale.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Ore_Bluestone_Shale.png",
+  "BlockType": {
+    "Gathering": {
+      "Breaking": {
+        "DropList": {
+          "Container": {
+            "Type": "Multiple",
+            "Containers": [
+              {
+                "Type": "Single",
+                "Item": {
+                  "ItemId": "Ore_Bluestone"
+                }
+              },
+              {
+                "Type": "Single",
+                "Item": {
+                  "ItemId": "Rock_Shale_Cobble"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "Textures": [
+      {
+        "Weight": 1,
+        "All": "BlockTextures/Rock_Shale.png"
+      }
+    ]
+  },
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -13.5
+    ]
+  }
+}

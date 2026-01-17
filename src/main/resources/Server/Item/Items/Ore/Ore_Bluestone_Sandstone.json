@@ -1,0 +1,52 @@
+{
+  "Parent": "Ore_Bluestone_Stone",
+  "TranslationProperties": {
+    "Name": "server.items.Ore_Bluestone_Sandstone.name",
+    "Description": "server.items.Ore_Bluestone_Sandstone.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Ore_Bluestone_Sandstone.png",
+  "BlockType": {
+    "Gathering": {
+      "Breaking": {
+        "DropList": {
+          "Container": {
+            "Type": "Multiple",
+            "Containers": [
+              {
+                "Type": "Single",
+                "Item": {
+                  "ItemId": "Ore_Bluestone"
+                }
+              },
+              {
+                "Type": "Single",
+                "Item": {
+                  "ItemId": "Rock_Sandstone_Cobble"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "Textures": [
+      {
+        "Weight": 1,
+        "Sides": "BlockTextures/Rock_Sandstone_Side.png",
+        "UpDown": "BlockTextures/Rock_Sandstone_Top.png"
+      }
+    ]
+  },
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -13.5
+    ]
+  }
+}
