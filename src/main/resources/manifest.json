@@ -1,7 +1,7 @@
 {
     "Group": "Eforen",
     "Name": "Bluestone",
-    "Version": "1.0.0",
+    "Version": "0.0.2",
     "Description": "Adds a resource that can be used to build logical and power systems to effect the world.",
     "Authors": [
         {
@@ -12,11 +12,19 @@
     ],
     "Website": "http://eforen.tv/mods/hytale/bluestone",
     "ServerVersion": "*",
-    "Dependencies": {},
-    "OptionalDependencies": {},
-    "LoadBefore": {},
+    "Dependencies": {
+        
+    },
+    "OptionalDependencies": {
+        
+    },
+    "LoadBefore": {
+        
+    },
     "DisabledByDefault": false,
     "IncludesAssetPack": true,
     "Main": "tv.eforen.bluestone.BluestonePlugin",
-    "SubPlugins": []
+    "SubPlugins": [
+        
+    ]
 }

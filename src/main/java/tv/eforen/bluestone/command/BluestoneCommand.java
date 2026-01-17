@@ -24,24 +24,6 @@ public class BluestoneCommand extends CommandBase {
 
     @Override
     protected void executeSync(@Nonnull CommandContext ctx) {
-        // Parse subcommands
-        String[] args = ctx.getArgs();
-        
-        if (args.length == 0) {
-            ctx.sendMessage(Message.raw("Bluestone v" + pluginVersion + " - Use /bluestone unittest to run tests"));
-            return;
-        }
-        
-        String subcommand = args[0].toLowerCase();
-        
-        switch (subcommand) {
-            case "unittest":
-                // TODO: Implement unittest command
-                ctx.sendMessage(Message.raw("Unit test command not yet implemented"));
-                break;
-            default:
-                ctx.sendMessage(Message.raw("Unknown subcommand: " + subcommand + ". Use /bluestone unittest"));
-                break;
-        }
+        ctx.sendMessage(Message.raw("Hello from Bluestone v" + pluginVersion + "! Plugin is working correctly."));
     }
 }

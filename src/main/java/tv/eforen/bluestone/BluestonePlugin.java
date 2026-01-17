@@ -10,11 +10,11 @@ import javax.annotation.Nonnull;
  * This class serves as the entrypoint for the Bluestone plugin. Use the setup method to register into game registries or add
  * event listeners.
  */
-public class Bluestone extends JavaPlugin {
+public class BluestonePlugin extends JavaPlugin {
 
     private static final HytaleLogger LOGGER = HytaleLogger.forEnclosingClass();
 
-    public Bluestone(@Nonnull JavaPluginInit init) {
+    public BluestonePlugin(@Nonnull JavaPluginInit init) {
         super(init);
         LOGGER.atInfo().log("Hello from " + this.getName() + " version " + this.getManifest().getVersion().toString());
     }
@@ -23,7 +23,15 @@ public class Bluestone extends JavaPlugin {
     protected void setup() {
         LOGGER.atInfo().log("Setting up plugin " + this.getName());
         // Register commands
-        this.getCommandRegistry().registerCommand(new command.BluestoneCommand(this.getName(), this.getManifest().getVersion().toString()));
+        try {
+            tv.eforen.bluestone.command.BluestoneCommand command = new tv.eforen.bluestone.command.BluestoneCommand(this.getName(), this.getManifest().getVersion().toString());
+            this.getCommandRegistry().registerCommand(command);
+            LOGGER.atInfo().log("Successfully registered /bluestone command");
+        } catch (Exception e) {
+            LOGGER.atInfo().log("Failed to register command: " + e.getMessage());
+            e.printStackTrace();
+        }
         // TODO: Register systems and event listeners here
     }
 }
+
